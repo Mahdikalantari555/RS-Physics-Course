@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">فیزیک سنجش از دور</string>
+    <string name="title_activity_main">فیزیک سنجش از دور</string>
+    <string name="package_name">ir.rsphysics.course</string>
+    <string name="custom_url_scheme">ir.rsphysics.course</string>
+</resources>

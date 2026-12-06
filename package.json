@@ -14,11 +14,18 @@
     "build:server": "npm run build:server --workspace=course",
     "start": "PORT=3000 HOST=0.0.0.0 node course/scripts/serve-static.mjs",
     "start:server": "PORT=3000 HOST=0.0.0.0 node course/.output/server/index.mjs",
+    "build:android": "node course/scripts/build-android.mjs && npx cap sync android",
+    "cap:sync": "npx cap sync android",
+    "cap:open": "npx cap open android",
     "lint": "npm run lint --workspace=course",
     "typecheck": "npm run typecheck --workspace=course",
     "preview": "npm run preview --workspace=course"
   },
   "dependencies": {
+    "@capacitor/android": "8",
+    "@capacitor/app": "8",
+    "@capacitor/cli": "8",
+    "@capacitor/core": "8",
     "@types/three": "^0.187.0",
     "three": "^0.187.0"
   }

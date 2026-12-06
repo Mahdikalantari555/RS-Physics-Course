@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-06T13:03:29.827Z",
+  "preset": "static",
+  "framework": {
+    "name": "nitro",
+    "version": "3.0.260610-beta"
+  },
+  "versions": {
+    "nitro": "3.0.260610-beta"
+  },
+  "serverEntry": "server/index.mjs",
+  "publicDir": "public",
+  "commands": {
+    "preview": "npx serve ./public"
+  },
+  "config": {}
+}

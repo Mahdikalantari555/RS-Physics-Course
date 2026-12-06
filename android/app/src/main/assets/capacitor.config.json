@@ -1,0 +1,16 @@
+{
+	"appId": "ir.rsphysics.course",
+	"appName": "فیزیک سنجش از دور",
+	"webDir": "course/.output/public",
+	"backgroundColor": "#f3eee6",
+	"server": {
+		"androidScheme": "https",
+		"hostname": "localhost"
+	},
+	"android": {
+		"backgroundColor": "#f3eee6",
+		"allowMixedContent": false,
+		"captureInput": true,
+		"webContentsDebuggingEnabled": false
+	}
+}
