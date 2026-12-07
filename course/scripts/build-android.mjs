@@ -13,7 +13,7 @@ import { spawnSync } from "node:child_process";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-const EXTERNAL_CDN_RE = /https?:\/\/(?:fonts\.googleapis\.com|fonts\.gstatic\.com|cdn\.jsdelivr\.net|unpkg\.com|cdnjs\.cloudflare\.com|static\.cloudflareinsights\.com)/i;
+const EXTERNAL_CDN_RE = /https?:\/\/(?:fonts\.googleapis\.com|fonts\.gstatic\.com|cdn\.jsdelivr\.net|unpkg\.com|cdnjs\.cloudflare\.com|static\.cloudflareinsights\.com|cloud\.umami\.is)/i;
 const PAGES_BASE_RE = /\/RS-Physics-Course\//;
 
 /**

@@ -53,3 +53,11 @@ test("validateOfflineAssetContent flags Cloudflare analytics beacon in offline H
   assert.equal(issues.length, 1);
   assert.match(issues[0], /external CDN/);
 });
+
+test("validateOfflineAssetContent flags Umami analytics script in offline HTML", () => {
+  const html =
+    '<script defer src="https://cloud.umami.is/script.js" data-website-id="0ada6f88-05af-45b5-921b-efeb4aa7dfa2"></script>';
+  const issues = validateOfflineAssetContent("index.html", html);
+  assert.equal(issues.length, 1);
+  assert.match(issues[0], /external CDN/);
+});
