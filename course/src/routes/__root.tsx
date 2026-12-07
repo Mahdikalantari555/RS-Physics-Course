@@ -29,6 +29,9 @@ export const Route = createRootRoute({
   notFoundComponent: NotFound,
 });
 
+const CF_ANALYTICS_ENABLED = import.meta.env.VITE_DISABLE_ANALYTICS !== "true";
+const CF_BEACON_CONFIG = JSON.stringify({ token: "9dc47a8d2ec44ae49fe3f95629bc40d2" });
+
 function Root() {
   return (
     <html lang="fa" dir="rtl" className="antialiased" suppressHydrationWarning>
@@ -43,6 +46,13 @@ function Root() {
           </ProgressProvider>
         </AuthProvider>
         <Scripts />
+        {CF_ANALYTICS_ENABLED && (
+          <script
+            type="module"
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon={CF_BEACON_CONFIG}
+          />
+        )}
       </body>
     </html>
   );

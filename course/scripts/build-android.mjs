@@ -13,7 +13,7 @@ import { spawnSync } from "node:child_process";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-const EXTERNAL_CDN_RE = /https?:\/\/(?:fonts\.googleapis\.com|fonts\.gstatic\.com|cdn\.jsdelivr\.net|unpkg\.com|cdnjs\.cloudflare\.com)/i;
+const EXTERNAL_CDN_RE = /https?:\/\/(?:fonts\.googleapis\.com|fonts\.gstatic\.com|cdn\.jsdelivr\.net|unpkg\.com|cdnjs\.cloudflare\.com|static\.cloudflareinsights\.com)/i;
 const PAGES_BASE_RE = /\/RS-Physics-Course\//;
 
 /**
@@ -91,6 +91,7 @@ async function runBuild() {
   env.NITRO_PRESET = "static";
   env.DISABLE_GROK_PWA = "1";
   env.VITE_AUTH_ENABLED = "false";
+  env.VITE_DISABLE_ANALYTICS = "true";
 
   const result = spawnSync(process.execPath, [viteBin, "build"], {
     cwd: courseRoot,

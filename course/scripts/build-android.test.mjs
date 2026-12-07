@@ -45,3 +45,11 @@ test("validateOfflineAssetContent flags external CDN URLs in HTML and CSS", () =
   assert.equal(issues.length, 1);
   assert.match(issues[0], /external CDN/);
 });
+
+test("validateOfflineAssetContent flags Cloudflare analytics beacon in offline HTML", () => {
+  const html =
+    '<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js"></script>';
+  const issues = validateOfflineAssetContent("index.html", html);
+  assert.equal(issues.length, 1);
+  assert.match(issues[0], /external CDN/);
+});
